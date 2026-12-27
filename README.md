@@ -1,8 +1,10 @@
 # 🐱 喵事不忘｜記得每件事，也別忘了休息
 
-**MeowReminder** · Windows 貓咪桌面提醒小幫手
+**喵事不忘** · Windows 貓咪桌面提醒小幫手
 
-[下載最新版（Windows）](https://github.com/BoZongStudio/MeowReminder/releases/latest/download/MeowReminder.exe)　·　[查看更新說明](https://github.com/BoZongStudio/MeowReminder/releases/latest)
+[下載喵事不忘.exe（Windows）](https://raw.githubusercontent.com/BoZongStudio/MeowReminder/refs/heads/main/%E5%96%B5%E4%BA%8B%E4%B8%8D%E5%BF%98.exe)　·　[查看更新說明](https://github.com/BoZongStudio/MeowReminder/releases/latest)
+
+只要下載「喵事不忘.exe」就能使用。程式會自動檢查新版，不用另外下載「更新資訊.txt」。
 
 不管你是學校裡忙於教學的老師、處理大小事務的行政人員、奔波於會議之間的上班族、面對客戶的業務人員，還是努力完成每一份作業的學生，每天總有許多事情需要記住。
 
